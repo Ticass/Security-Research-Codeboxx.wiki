@@ -3,7 +3,9 @@
 What is XSS ? XSS, also known as cross site scripting, is when a user can type Javascript or whatever code your website is using, inside a text field or any html form field, and execute malicious code, such as stealing your Json token and log in as you. the attacker could also use one of his own websites to execute malicious code into your website, this is done using something like an image tag in html 
 
 the hacker could do this for example 
-``
+```
 <img src="https://yourwebsite.com/users/1/destroy>
-``
+```
+
+and if your website is not protected against these types of attacks, then the hacker will have successfully removed the user 1 from your web application in less than 30 seconds. Let's assume this hacker was a newbie. Now, imagine if the hacker would've been experienced, he could probably use different lines of codes to access even more private things, the hacker could even get to the edit section of the user profile, edit his password, and get all of his bank information if your app uses payment.
 
