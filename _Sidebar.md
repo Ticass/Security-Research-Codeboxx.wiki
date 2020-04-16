@@ -2,6 +2,6 @@
 
 [How to combat XSS](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-XSS)
 
-[SQL Injection]()
+[SQL Injection](https://github.com/Ticass/Security-Research-Codeboxx/wiki/SQL-Injections)
 
 [How to combat SQL injections]()
