@@ -6,6 +6,7 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 ## XSS
 
 [What's an XSS Attack]()
+
 [How to protect yourself against XSS]()
 
 ## SQL
