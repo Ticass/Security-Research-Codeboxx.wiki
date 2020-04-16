@@ -8,4 +8,4 @@
 
 * [Broken Authentication]()
 
-*[How To Fix Broken Authentication]()
+* [How To Fix Broken Authentication]()
