@@ -13,6 +13,6 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 
 [What's an SQL injection](https://github.com/Ticass/Security-Research-Codeboxx/wiki/SQL-Injections)
 
-[How to combat SQL Injection]()
+[How to combat SQL Injection](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-SQL-injections)
 
 
