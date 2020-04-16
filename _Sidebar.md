@@ -4,4 +4,4 @@
 
 [SQL Injection](https://github.com/Ticass/Security-Research-Codeboxx/wiki/SQL-Injections)
 
-[How to combat SQL injections]()
+[How to combat SQL injections](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-SQL-injections)
