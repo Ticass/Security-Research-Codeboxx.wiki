@@ -7,7 +7,7 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 
 [What's an XSS Attack](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Cross-Site-Scripting-(XSS))
 
-[How to protect yourself against XSS]()
+[How to protect yourself against XSS](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-XSS)
 
 ## SQL
 
