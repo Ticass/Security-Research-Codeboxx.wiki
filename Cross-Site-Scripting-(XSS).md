@@ -11,11 +11,18 @@ and if your website is not protected against these types of attacks, then the ha
 
 ## Here are some examples of xss atttacks
 
-<script> tag
-a <script> tag can be extremelly dangerous, that means that the hacker could use a payload he wrote by himself, and use the <script> tag to attack your website with the script he wrote, if you know javascript, you'll know how easy it is, and how somebody with coding experience could make your website go down in less than 15 minutes
+**<script> tag**
+a <script> tag can be extremelly dangerous, that means that the hacker could use a payload he wrote by himself, and use the <script> tag to attack your website with the script he wrote, if you know javascript, you'll know how easy it is, and how somebody with coding experience could make your website go down in less than 15 minutes.
 
-```
-<img src="https://yourwebsite.com/users/1/destroy>
-```
+**JavaScript events**
+JavaScript event attributes such as onload and onerror can be used in many different tags. This is a very popular XSS attack vector.
+
+**<body> tag**
+You can execute an xss payload using the <body> html tag combined with javascript together and you can execute payloads, delete things, etc....
+
+**<img> tag**
+Some browsers execute JavaScript found in the <img> attributes.
+
+
 
 
