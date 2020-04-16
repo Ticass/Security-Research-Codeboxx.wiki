@@ -6,6 +6,6 @@
 
 * [How to combat SQL injections](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-SQL-injections)
 
-* [Broken Authentication]()
+* [Broken Authentication](https://github.com/Ticass/Security-Research-Codeboxx/wiki/What-Is-Broken-Authentication)
 
 * [How To Fix Broken Authentication]()
