@@ -17,7 +17,7 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 
 ## Authentication
 
-* [What's Broken Authentication]()
+* [What's Broken Authentication](https://github.com/Ticass/Security-Research-Codeboxx/wiki/What-Is-Broken-Authentication)
 * [How To Fix It]()
 
 
