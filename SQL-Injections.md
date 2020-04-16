@@ -69,7 +69,7 @@ For the hacker of course...
 
 ### Conclusion
 
-Based on my evidence, protecting yourself against these types of attacks is extremely important, although, it might seem hard to protect yourself against these type of attacks, it is not as hard as you think ! I hope you enjoyed reading my page, in the future, I hope people become more aware of SQL injections and invest more into securing their applications against these types of attacks. Without Further Redo, if you want to protect yourself against these types of attacks you can read my [article]()
+Based on my evidence, protecting yourself against these types of attacks is extremely important, although, it might seem hard to protect yourself against these type of attacks, it is not as hard as you think ! I hope you enjoyed reading my page, in the future, I hope people become more aware of SQL injections and invest more into securing their applications against these types of attacks. Without Further Redo, if you want to protect yourself against these types of attacks you can read my [article](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-SQL-injections)
 
 
 
