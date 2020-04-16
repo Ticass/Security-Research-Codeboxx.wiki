@@ -7,4 +7,7 @@ many tools and resources are available online, for free, that will guide you thr
 
 **NEVER** trust anybody's input, treat user input as malicious unless proved otherwise !
 
-What I mean by this, is that you need to ensure that your user's input only contains characters that are allowed where they should be allowed. There is no possible case where a user should type ``<script>`` or these kind of [Unicode characters](https://home.unicode.org/) ``=, "", OR, {, ;`` 
+What I mean by this, is that you need to ensure that your user's input only contains characters that are allowed where they should be allowed. There is no possible case where a user should type ``<script>`` or these kind of [Unicode characters](https://home.unicode.org/) ``=, "", OR, {, ;`` inside a password or email field, if a user tries to enter these, it is definitly a malicious attempt and you should have filters in place to ensure that nobody can type these
+
+## Validate Input String Server-Side
+
