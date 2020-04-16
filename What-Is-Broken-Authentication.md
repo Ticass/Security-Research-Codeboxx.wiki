@@ -28,6 +28,12 @@ this is very bad, because an attacker could use this session ID to try and grant
 
 Imagine somebody is using a public computer, the user is done with his session, but instead of logging out he just closes the page. later this day, somebody else might go on the same computer, use the same browser and website and find that the user before him has not logged out, because the user is still authenticated. this person could then proceeed and do malicious things with this person's account such as change his passwords or infos and completely Hijack the account, in the process, possibly steal this user's bank info
 
+### Passwords are not hashed and salted when stored inside the database
+
+whenever you store a private information inside a database such as a password, you need to encrypt it, otherwise, if your database gets hacked, the hackers will have access to everyone's password, and that could be very bad. If you know one of your user's password just by looking at it inside the database, your app is not secure
+
+
+
 
 
 
