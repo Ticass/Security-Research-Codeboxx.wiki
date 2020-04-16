@@ -5,7 +5,7 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 
 ## XSS
 
-[What's an XSS Attack]()
+[What's an XSS Attack](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Cross-Site-Scripting-(XSS))
 
 [How to protect yourself against XSS]()
 
