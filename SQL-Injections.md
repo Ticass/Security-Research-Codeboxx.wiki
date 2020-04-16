@@ -38,7 +38,7 @@ SELECT * FROM Users WHERE Name ="" or ""="" AND Pass ="" or ""=""
 ```
 
 This statement returns all the rows inside the users table, since **or ""=""** is always **TRUE**
-Now, that's scary not to say the least !, and it only takes a minute or so to execute this attack, anybody can execute this, imagine what a senior hacker with bad intentions could do to your application ! you your employees and your customers' privacy are at risk, And as I mentioned before, if your customers cannot **trust** your **website** they will not make business with you ! First impression is something really important when it comes to your web application.
+Now, that's scary not to say the least !, and it only takes a minute or so to execute this attack, anybody can execute this, imagine what a senior hacker with bad intentions could do to your application ! you, your employees and your customers' privacy are at risk, And as I mentioned before, if your customers cannot **trust** your **website** they will not make business with you ! First impression is something really important when it comes to your web application.
 
 ## How can a hacker damage my database ?
 
