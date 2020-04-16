@@ -1,7 +1,11 @@
-[Cross Site Scripting (XSS)](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Cross-Site-Scripting-(XSS))
+* [Cross Site Scripting (XSS)](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Cross-Site-Scripting-(XSS))
 
-[How to combat XSS](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-XSS)
+* [How to combat XSS](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-XSS)
 
-[SQL Injection](https://github.com/Ticass/Security-Research-Codeboxx/wiki/SQL-Injections)
+* [SQL Injection](https://github.com/Ticass/Security-Research-Codeboxx/wiki/SQL-Injections)
 
-[How to combat SQL injections](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-SQL-injections)
+* [How to combat SQL injections](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-to-combat-SQL-injections)
+
+* [Broken Authentication]()
+
+*[How To Fix Broken Authentication]()
