@@ -10,5 +10,5 @@
 * [Broken Authentication](https://github.com/Ticass/Security-Research-Codeboxx/wiki/What-Is-Broken-Authentication)
 * [How To Fix Broken Authentication](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-To-Fix-Broken-Auth)
 ## Logging And Monitoring
-[Insufficient Logging And Monitoring](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Insufficient-logging-and-monitoring)
-[How to Improve Logging]()
+* [Insufficient Logging And Monitoring](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Insufficient-logging-and-monitoring)
+* [How to Improve Logging]()
