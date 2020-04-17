@@ -20,10 +20,14 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 * [What's Broken Authentication](https://github.com/Ticass/Security-Research-Codeboxx/wiki/What-Is-Broken-Authentication)
 * [How To Fix It](https://github.com/Ticass/Security-Research-Codeboxx/wiki/How-To-Fix-Broken-Auth)
 
-# Logging And Monitoring
+## Logging And Monitoring
 
 * [The Difference Between Logging And Monitoring](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Insufficient-logging-and-monitoring)
 * [How To Improve On That]()
+
+## Using Components With Known Vulnerabilities
+* [Known Vulnerabilities From Popular Components]()
+* [How To Protect Yourself Against These Vulnerabilities](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Ways-To-Protect-Yourself-Against-Known-Vulnerabilities)
 
 
 
