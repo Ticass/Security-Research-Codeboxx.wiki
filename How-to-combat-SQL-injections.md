@@ -38,6 +38,21 @@ How this process works is simple:
 ### conclusion
 
 I hope this article helped you learn more about how to secure your web application against Sql Injections 
+and here is a small example that I used in my Ruby On Rails Application to secure the whole thing 
+```ruby
+#controllers/intervention_controller.rb
+def building_select
+    p params["customer_id"]
+      @buildings = Building.where(customer_id: params["customer_id"])
+      respond_to do |format |
+         format.json {
+             render json: {
+                 buildings: @buildings
+             }
+         }
+      end
+  end
+```
 
 
 
