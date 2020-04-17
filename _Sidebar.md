@@ -14,4 +14,4 @@
 * [How to Improve Logging]()
 ## Using Components With Known Vulnerabilities
 * [Known Vulnerabilities Of Popular Components](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Using-Components-With-Known-Vulnerabilities)
-* [Ways To Protect Yourself Against These Components]()
+* [Ways To Protect Yourself Against These Components](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Ways-To-Protect-Yourself-Against-Known-Vulnerabilities)
