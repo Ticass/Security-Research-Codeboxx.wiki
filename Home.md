@@ -26,7 +26,7 @@ Also, you'll find info on how to counter these attacks and protect yourself agai
 * [How To Improve On That]()
 
 ## Using Components With Known Vulnerabilities
-* [Known Vulnerabilities From Popular Components]()
+* [Known Vulnerabilities From Popular Components](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Using-Components-With-Known-Vulnerabilities)
 * [How To Protect Yourself Against These Vulnerabilities](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Ways-To-Protect-Yourself-Against-Known-Vulnerabilities)
 
 
