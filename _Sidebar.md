@@ -12,3 +12,6 @@
 ## Logging And Monitoring
 * [Insufficient Logging And Monitoring](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Insufficient-logging-and-monitoring)
 * [How to Improve Logging]()
+## Using Components With Known Vulnerabilities
+* [Known Vulnerabilities Of Popular Components](https://github.com/Ticass/Security-Research-Codeboxx/wiki/Using-Components-With-Known-Vulnerabilities)
+* [Ways To Protect Yourself Against These Components]()
